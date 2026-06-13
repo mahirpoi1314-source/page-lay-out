@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form document</title>
+    <style>
+        body {
+        font-family: Arial, sans-serif;
+        background: #f0f4f8;
+        margin: 0;
+        padding: 20px;
+    }
+
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    fieldset {
+        border: 2px solid #4a90e2;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    legend {
+        font-size: 1.5em;
+        font-weight: bold;
+        color: #4a90e2;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="date"],
+    input[type="color"]{
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        transition: border-color 0.3s ease;
+        box-sizing: border-box;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus,
+    input[type="tel"]:focus,
+    
+    input[type="date"]:focus,
+    input[list]:focus,
+    select:focus {
+        border-color: #4a90e2;
+        outline: none;
+    }
+
+    
+    input[type="radio"] {
+        margin-right: 8px;
+    }
+
+    h2 {
+        color: #333;
+        font-size: 1.2em;
+        margin-top: 20px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 25px;
+        background-color: #4a90e2;
+        color: white;
+        font-size: 1em;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        margin-right: 10px;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+        background-color: #357ABD;
+    }
+
+
+    ::placeholder {
+        color: #aaa;
+        font-style: italic;
+    }  
+    </style>
+</head>
+<body>
+     <div>
+        <form action=""  method="">
+         <fieldset>
+            <Legend> company registeration form </Legend>
+            <p>
+                <label for="FirstName">First Name:</label><br>
+                <input type="text" name="FirstName" id="FirstName" placeholder=" Enter First Name" required>
+            </p>
+            <p>
+                <label for="Middle Name">Middle Name:</label><br>
+                <input type="text" name="Middle Name" id="Middle Name" placeholder=" Enter Middle Name" required>
+            </p>
+            <p>
+                <label for="Last Name">Last Name:</label><br>
+                <input type="text" name="Last Name" id="Last Name" placeholder=" Enter Last Name" required>
+            </p>
+            <p>
+                <label for="Password">Password:</label><br>
+                <input type="password" name="password" id="password" placeholder="Enetr password" required maxlength="6">
+            </p>
+            <p>
+                <label for="Email address">Email address:</label><br>
+                <input type="email" name="email" id="Email" placeholder="Enter email address" required>
+            </p>
+            <p>
+                <label for="Telephone:">Telephone</label><br>
+                <input type="tel" name="Telephone" id="Telephone" placeholder="Enetr Telephone Number" required>
+            </p>
+            <p>
+                <label for="Gender">Gender</label><br>
+                <input type="radio" name="Gender" id="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="Gender" id="Female">
+                <label for="Female">Female</label>
+                
+            </p>
+             <p>
+                <label for="">chhose DOB</label><br>
+                <input type="date" name="DOB" id="DOB" >
+            </p>
+            <p>
+                <input type="submit" name="registeration form" id="registeration form" value="Save data">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+               <br>
+                <br>
+                <input type="reset" name="clear form" id="clear form" value=" clear form ">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+         </fieldset>
+        </form>
+     </div>
+</body>
+</html>
